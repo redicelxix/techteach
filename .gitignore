@@ -3,3 +3,7 @@ backend/data/
 backend/.env
 backend/.mvn/wrapper/maven-wrapper.jar
 *.log
+/rzp.txt
+/.env
+/apache-maven-*/
+/VSCodeUserSetup-*.exe

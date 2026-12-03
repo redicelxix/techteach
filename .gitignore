@@ -1,0 +1,5 @@
+backend/target/
+backend/data/
+backend/.env
+backend/.mvn/wrapper/maven-wrapper.jar
+*.log
